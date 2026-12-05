@@ -15,7 +15,3 @@ env/
 .DS_Store
 Thumbs.db
 
-# Saved bookings contain customer names.
-# Uncomment the next line to keep them out of GitHub.
-# (The program recreates the file, but the booking/ folder must exist.)
-# booking/bookings.csv
