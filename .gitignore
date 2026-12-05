@@ -1,0 +1,21 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Saved bookings contain customer names.
+# Uncomment the next line to keep them out of GitHub.
+# (The program recreates the file, but the booking/ folder must exist.)
+# booking/bookings.csv
